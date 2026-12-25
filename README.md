@@ -46,14 +46,14 @@ Le fichier `Description.md` détaille ces méthodes de génération.
 
 - Windows avec **CATIA V5** installé (licence Part Design)
 - **Microsoft Excel** (pour la méthode VBA Excel)
-- **Python 3** (pour la méthode Python) et les bibliothèques utilisées dans `Table3.py` *(à compléter, par exemple `pywin32`)*
+- **Python 3** 64 bits (pour la méthode Python) et `pywin32`, installé avec `requirements.txt`
 
 ## Utilisation
 
 ### Méthode 1 : VBA Excel
 1. Ouvrez Excel, puis l'éditeur VBA avec `Alt + F11`.
 2. Faites Fichier > Importer un fichier et choisissez `Table3_Excel_CATIA.bas`.
-3. Ouvrez CATIA V5, puis lancez la macro depuis Excel.
+3. Ouvrez CATIA V5, puis lancez la macro `Table3_Generer` depuis Excel (`Alt + F8`).
 
 ### Méthode 2 : CATScript
 1. Dans CATIA V5, faites Outils > Macro > Macros (`Alt + F8`).
@@ -64,6 +64,7 @@ Le fichier `Description.md` détaille ces méthodes de génération.
 1. Ouvrez CATIA V5.
 2. Dans un terminal, lancez :
    ```
+   pip install -r requirements.txt
    python Table3.py
    ```
 
@@ -76,10 +77,11 @@ Le fichier `Table __.CATPart` est un exemple de pièce générée par les script
 ```
 ├── Description.md                    Détail des méthodes de génération
 ├── Table3.py                         Méthode Python
+├── requirements.txt                  Dépendance Python (pywin32)
 ├── Table3_Excel_CATIA.bas            Méthode VBA Excel
 ├── Table3_PartDesign_v5.CATScript    Méthode CATScript
 ├── Table __.CATPart                  Pièce exemple générée
-└── table_catia.png                   Image de la table du catia
+├── table_catia.png                   Image de la table du catia
 └── demo_catia.gif                    Un GIF du table_Catia
 ```
 
