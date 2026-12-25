@@ -4,9 +4,9 @@ Table3 - ENSAM CASA (plan Table3.pdf, A2)
 Equivalent Python du module VBA Excel "Table3_CATIA" : pilote CATIA V5 par COM.
 
 Prerequis : Windows + CATIA V5 installe + Python 64 bits + pywin32
-    pip install pywin32
+    pip install -r requirements.txt
 
-Lancer :  python table3_catia.py
+Lancer :  python Table3.py
 
 Repere : X = longueur (1350), Y = profondeur (860), Z = hauteur (2130)
 Origine : coin arriere-gauche au sol. Unites : mm
